@@ -1,0 +1,10 @@
+{
+  "name": "ㄅㄆㄇ小森林",
+  "short_name": "ㄅㄆㄇ小森林",
+  "description": "粉彩童趣繪本風 iPad 注音學習遊戲",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#FCE0F4",
+  "theme_color": "#F58EC9"
+}
